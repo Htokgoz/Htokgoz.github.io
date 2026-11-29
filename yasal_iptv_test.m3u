@@ -28,37 +28,46 @@ https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
 # ==========================================
-# FİLMLER (VOD - TAMAMI HLS .m3u8)
+# FİLMLER (VOD - MP4 / H.264)
 # ==========================================
-#EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny (2008) [HLS]
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny (2008) [W3C]
+https://media.w3.org/2010/05/bunny/trailer.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Filmler | Bilim Kurgu",Tears of Steel (2012) [HLS]
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel (2010) [W3C]
+https://media.w3.org/2010/05/sintel/trailer.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel (2010) [HLS]
-https://storage.googleapis.com/shaka-demo-assets/sintel-hls/hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny Full (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny Full (2008) [Blender]
+https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Angel One (Shaka Test)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Filmler | Bilim Kurgu",Angel One [HLS Çoklu Dil]
-https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sintel HD (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel HD (2010) [Blender]
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Filmler | Bilim Kurgu",Tears of Steel (2012) [GCS]
+https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Jellyfish 720p Test" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephants_Dream_poster_source.jpg/400px-Elephants_Dream_poster_source.jpg" group-title="Filmler | Belgesel",Jellyfish 720p [TestVideos]
+https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_1MB.mp4
 
 # ==========================================
-# DİZİLER (SEZON / BÖLÜM - TAMAMI HLS .m3u8)
+# DİZİLER (SEZON / BÖLÜM - MP4 / S01E01 FORMATI)
 # ==========================================
-#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01 E01 - Başlangıç
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01E01
+https://media.w3.org/2010/05/bunny/trailer.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01 E02 - Çelik Gözyaşları
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01E02
+https://media.w3.org/2010/05/sintel/trailer.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02 E01 - Yeni Sezon
-https://storage.googleapis.com/shaka-demo-assets/sintel-hls/hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01E03" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01E03
+https://media.w3.org/2010/05/video/movie_300.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02 E02 - Final
-https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02E01
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Teknik Test Serisi S01 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Teknik Test Serisi",Teknik Test Serisi S01 E01 - Apple BipBop
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02E02
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Teknik Test Serisi S01 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Teknik Test Serisi",Teknik Test Serisi S01 E02 - Apple TS
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Test Serisi S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Test Serisi",Test Serisi S01E01
+https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Test Serisi S01E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Test Serisi",Test Serisi S01E02
+https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
