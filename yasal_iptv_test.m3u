@@ -21,9 +21,6 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/512px-Deutsche_Welle_symbol_2012.svg.png" group-title="Canlı TV | Uluslararası",DW English HD
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png" group-title="Canlı TV | Uluslararası",Al Jazeera English
-https://live-hls-web-aje.getaj.net/AJE/index.m3u8
-
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" group-title="Live TV - Turkish",TRT Haber (Turkish)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
