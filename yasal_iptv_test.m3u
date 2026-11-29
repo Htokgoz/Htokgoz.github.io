@@ -178,21 +178,21 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 # FİLMLER (VOD - MP4 / H.264)
 # ==========================================
 #EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny (2008) [W3C]
-https://media.w3.org/2010/05/bunny/trailer.mp4
+https://media.w3.org/2010/05/bunny/movie.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel (2010) [W3C]
+#EXTINF:-1 tvg-id="" tvg-name="Sintel Trailer (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel (2010) [W3C]
 https://media.w3.org/2010/05/sintel/trailer.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny Full (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny Full (2008) [Blender]
 https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Sintel HD (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel HD (2010) [Blender]
+#EXTINF:-1 tvg-id="" tvg-name="Sintel 720p (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel 720p (2010) [Blender]
 https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Filmler | Bilim Kurgu",Tears of Steel (2012) [GCS]
-https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Sintel 1080p (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel 1080p (2010) [Blender]
+https://download.blender.org/durian/trailer/sintel_trailer-1080p.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Jellyfish 720p Test" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephants_Dream_poster_source.jpg/400px-Elephants_Dream_poster_source.jpg" group-title="Filmler | Belgesel",Jellyfish 720p [TestVideos]
+#EXTINF:-1 tvg-id="" tvg-name="Jellyfish 720p" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephants_Dream_poster_source.jpg/400px-Elephants_Dream_poster_source.jpg" group-title="Filmler | Belgesel",Jellyfish 720p [TestVideos]
 https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_1MB.mp4
 
 # ==========================================
@@ -214,7 +214,7 @@ https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
 https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Test Serisi S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Test Serisi",Test Serisi S01E01
-https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Test Serisi S01E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Test Serisi",Test Serisi S01E02
-https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+https://download.blender.org/durian/trailer/sintel_trailer-1080p.mp4
