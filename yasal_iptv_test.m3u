@@ -1,0 +1,70 @@
+#EXTM3U
+
+# ==========================================
+# CANLI TV KANALLARI (YASAL / ŞİFRESİZ)
+# ==========================================
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TRT_1_logo_%282021-%29.svg/512px-TRT_1_logo_%282021-%29.svg.png" group-title="Canlı TV | Türkiye",TRT 1 HD
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/TRT_Haber_logo_%282020%29.svg/512px-TRT_Haber_logo_%282020%29.svg.png" group-title="Canlı TV | Türkiye",TRT Haber HD
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/TRT_Belgesel_logo_%282019%29.svg/512px-TRT_Belgesel_logo_%282019%29.svg.png" group-title="Canlı TV | Türkiye",TRT Belgesel HD
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/TRT_%C3%87ocuk_logo_%282021%29.svg/512px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Canlı TV | Türkiye",TRT Çocuk HD
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/TRT_World_logo.svg/512px-TRT_World_logo.svg.png" group-title="Canlı TV | Uluslararası",TRT World HD
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/512px-Deutsche_Welle_symbol_2012.svg.png" group-title="Canlı TV | Uluslararası",DW English HD
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png" group-title="Canlı TV | Uluslararası",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Red_Bull_TV_logo.svg/512px-Red_Bull_TV_logo.svg.png" group-title="Canlı TV | Spor & Yaşam",Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+# ==========================================
+# FİLMLER (VOD - TELİFSİZ / CREATIVE COMMONS)
+# ==========================================
+#EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny (2008) [MP4]
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Big Buck Bunny (HLS Test)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Filmler | Animasyon",Big Buck Bunny (HLS ABR Test)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/400px-Sintel_poster.jpg" group-title="Filmler | Fantastik",Sintel (2010) [HLS Çoklu Dil/Altyazı]
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Filmler | Bilim Kurgu",Tears of Steel (2012) [MP4]
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Elephants Dream (2006)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephants_Dream_poster_source.jpg/400px-Elephants_Dream_poster_source.jpg" group-title="Filmler | Animasyon",Elephants Dream (2006) [MP4]
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+
+# ==========================================
+# DİZİLER (SEZON / BÖLÜM TEST YAPISI)
+# ==========================================
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01 E01 - Başlangıç
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01 E02 - Kaçış
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S01 E03" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S01 E03 - Eğlence
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02 E01 - Yeni Sezon
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="Açık Kaynak Hikayeleri S02 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg" group-title="Diziler | Açık Kaynak Hikayeleri",Açık Kaynak Hikayeleri S02 E02 - Final
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="HLS Teknik Test Serisi S01 E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Teknik Test Serisi",HLS Teknik Test Serisi S01 E01 - BipBop 16x9
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HLS Teknik Test Serisi S01 E02" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tears_of_Steel_poster.jpg/400px-Tears_of_Steel_poster.jpg" group-title="Diziler | Teknik Test Serisi",HLS Teknik Test Serisi S01 E02 - Sintel HLS
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
